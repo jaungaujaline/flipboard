@@ -1,0 +1,160 @@
+{
+  "version": 6,
+  "project": "Jaungauja Flipboard - Latvian-only 6-row no-header",
+  "board": {
+    "cols": 12,
+    "rows": 6,
+    "header": false,
+    "cycle_delay_ms": 12000,
+    "languages": [
+      "lv"
+    ],
+    "auto_language_cycle": false
+  },
+  "layout": {
+    "overview": {
+      "type": "departure_overview",
+      "services_per_page": 3,
+      "destination_rows": [
+        1,
+        3,
+        5
+      ],
+      "time_rows": [
+        2,
+        4,
+        6
+      ],
+      "destination_align": "left",
+      "time_align": "right",
+      "allow_abbreviations": false,
+      "max_destination_chars": 12
+    },
+    "detail": {
+      "type": "service_detail",
+      "rows": {
+        "1": "destination",
+        "2": "time",
+        "3": "platform",
+        "4": "status",
+        "5": "blank",
+        "6": "announcement"
+      }
+    }
+  },
+  "status_texts": {
+    "on_time": {
+      "lv": "LAIKĀ"
+    }
+  },
+  "announcement_texts": {
+    "mind_gap": {
+      "lv": "MIND THE GAP"
+    }
+  },
+  "platform_texts": {
+    "1": {
+      "lv": "PLATFORMA 1"
+    },
+    "2": {
+      "lv": "PLATFORMA 2"
+    }
+  },
+  "defaults": {
+    "status": "on_time",
+    "announcement": "mind_gap"
+  },
+  "services": [
+    {
+      "id": "riga_1205",
+      "destination": "RĪGA",
+      "time": "12:05",
+      "platform": "1"
+    },
+    {
+      "id": "carnikava_1212",
+      "destination": "CARNIKAVA",
+      "time": "12:12",
+      "platform": "2"
+    },
+    {
+      "id": "gauja_1220",
+      "destination": "GAUJA",
+      "time": "12:20",
+      "platform": "1"
+    },
+    {
+      "id": "saulkrasti_1235",
+      "destination": "SAULKRASTI",
+      "time": "12:35",
+      "platform": "2"
+    },
+    {
+      "id": "skulte_1248",
+      "destination": "SKULTE",
+      "time": "12:48",
+      "platform": "1"
+    },
+    {
+      "id": "jaungauja_1300",
+      "destination": "JAUNGAUJA",
+      "time": "13:00",
+      "platform": "2"
+    }
+  ],
+  "cycle": [
+    {
+      "type": "overview",
+      "service_ids": [
+        "riga_1205",
+        "carnikava_1212",
+        "gauja_1220"
+      ]
+    },
+    {
+      "type": "detail",
+      "service_id": "riga_1205"
+    },
+    {
+      "type": "detail",
+      "service_id": "carnikava_1212"
+    },
+    {
+      "type": "detail",
+      "service_id": "gauja_1220"
+    },
+    {
+      "type": "overview",
+      "service_ids": [
+        "saulkrasti_1235",
+        "skulte_1248",
+        "jaungauja_1300"
+      ]
+    },
+    {
+      "type": "detail",
+      "service_id": "saulkrasti_1235"
+    },
+    {
+      "type": "detail",
+      "service_id": "skulte_1248"
+    },
+    {
+      "type": "detail",
+      "service_id": "jaungauja_1300"
+    }
+  ],
+  "sound": {
+    "enabled": true,
+    "mode": "split_flap_clack_prototype",
+    "volume_percent": 28,
+    "clack_files": [
+      "assets/sound/clack_01.wav",
+      "assets/sound/clack_02.wav",
+      "assets/sound/clack_03.wav",
+      "assets/sound/clack_04.wav"
+    ],
+    "settle_file": "assets/sound/settle.wav",
+    "hardware_intent": "randomized short clacks during flip animation; one settle click at the end"
+  }
+}
